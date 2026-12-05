@@ -9,9 +9,9 @@ Phrase choc : The show must go on, even when there's nobody watching.
 
 ### Le public cible
 
-Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : ...
+Nommer le public cible (ex. : les adolescents de 13 à 17 ans qui regardent des vidéos courtes sur leur téléphone) : Les jeunes adultes de 16 a 25 ans qui aiment les filmes d'horreur psychologique et les adultes de 30 à 50 ans qui ont grandi avec The Muppet Show qui aiment les histoires nostalgiques revisitées dans un univers sombre. 
 
-Ce qui est important pour ce public : ...
+Ce qui est important pour ce public : Une histoire originale, une ambiance qui est inquiétante, des références nostalgiques et un scénario qui transforme quelque chose de familier en une expérience inattendue. Le public recherche aussi une histoire qui provoque des émotions et qui laisse place à l'interprétation.
 
 ### La concurrence
 
