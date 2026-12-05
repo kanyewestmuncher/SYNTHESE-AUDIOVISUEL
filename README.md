@@ -1,9 +1,9 @@
-# Titre du film ou de la série
+# The Last Muppet Show
 
-Phrase choc : ...
+Phrase choc : The show must go on, even when there's nobody watching.
 
-- Type de projet : film ou série (prise de vue réelle ou animation)
-- Auteur : ...
+- Type de projet : Court métrage audiovisuel avec des marionnettes et effets visuels
+- Auteur : Joseph Karib
 
 ## 1. L'analyse des besoins
 
