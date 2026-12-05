@@ -22,9 +22,9 @@ Ce qui est important pour ce public : Une histoire originale, une ambiance qui e
 
 ## 2. Le concept
 
-- Une phrase (logline : un personnage, un objectif, un obstacle) : ...
-- Format (long métrage, série de ... épisodes de ... minutes, capsules) : ...
-- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : ...
+- Une phrase (logline : un personnage, un objectif, un obstacle) : Kermit tente de continuer son émission après la disparition mystérieuse de ses amis, mais découvre progressivement que tout son univers pourrait être le produit de son imagination. (logline)
+- Format (long métrage, série de ... épisodes de ... minutes, capsules) : Court métrage de 20 à 30 minutes.
+- Ton (léger, sérieux, humoristique) et but (divertir, informer, émouvoir, convaincre) : Ça commence avec un ton humoristique et léger et devient progressivement sombre, mystérieux et inquiétant. Le but est de divertir, surprendre et provoquer un sentiment de malaise chez la personne qui écoute.
 
 ### Les éléments importants appliqués au projet
 
