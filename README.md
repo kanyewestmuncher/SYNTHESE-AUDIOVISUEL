@@ -18,7 +18,7 @@ Ce qui est important pour ce public : Une histoire originale, une ambiance qui e
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
 | Winnie the Pooh: Blood and honey | Transforme des personnages nostalgique en personnages d'horreur  | Se concentre trop sur la violence et le choc | Une approche plus psychologique et émotionnelle |
-| ... | ... | ... | ... |
+| The Truman Show | Explore la réalité artificielle et la perte de contrôle | Pas un film d'horreur | mélange entre la nostalgie télévisuelle et l'horreur psychologique |
 
 ## 2. Le concept
 
