@@ -17,7 +17,7 @@ Ce qui est important pour ce public : Une histoire originale, une ambiance qui e
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| ... | ... | ... | ... |
+| Winnie the Pooh: Blood and honey | Transforme des personnages nostalgique en personnages d'horreur  | Se concentre trop sur la violence et le choc | Une approche plus psychologique et émotionnelle |
 | ... | ... | ... | ... |
 
 ## 2. Le concept
