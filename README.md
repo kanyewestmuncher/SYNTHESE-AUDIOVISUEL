@@ -36,18 +36,18 @@ Ce qui est important pour ce public : Une histoire originale, une ambiance qui e
 - L'élément déclencheur: Pendant une pause pour les annonces, Kermit remarque que certains de ses amis ont mystérieusement disparu des coulisses. Il commence à les chercher, mais personne ne semble pouvoir lui répondre.
 - Le revirement (plot twist): Kermit découvre au fil du temps que ses amis, le public et même l'invité spécial n'ont jamais réellement existé. Il imaginait toute l'émission et vit dans une réalité déformée.
 - La fin : Le spectateur découvre que Kermit est seul dans un théâtre abandonné. Même à ça, il continue de présenter son émission devant une salle vide, pendant que les applaudissements enregistrés continuent de jouer.
-- 
-- **Le personnage principal** :
-    - Description (physique et psychologique) : ...
-    - Son désir (ce qu'il veut) : ...
-    - Son besoin (ce qu'il lui faut) : ...
-    - Son évolution : ...
-- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : ...
-- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : ...
+  
+- **Le personnage principal** : Kermit the frog
+    - Description (physique et psychologique) : grenouille verte, généralement calme, optimiste et organisé. Il est habitué à être le centre de l'attention et à diriger son émission. Au fil de l'histoire, il devient confus, anxieux et de plus en plus isolé.
+    - Son désir (ce qu'il veut) : Continuer son émission et garder l'univers dans lequel il croit vivre.
+    - Son besoin (ce qu'il lui faut) : Faire face à sa réalité et comprendre ce qui se passe autour de lui.
+    - Son évolution : Il passe d'un animateur heureux et confiant à un personnage complètement isolé qui perd progressivement la boule.
+- **L'univers** : où et quand, et un élément de folklore mis en scène plutôt qu'expliqué : L'histoire se déroule dans un vieux théâtre inspiré des émissions américaines des années 1970. Un élément de folklore mis en scène est l'expression « The show must go on » : le spectacle doit continuer malgré les problèmes. Kermit applique cette idée jusqu'au bout, même quand son émission n'a plus de public ni de participants.
+- **La direction cinématographique** : cadrage, éclairage, rythme du montage, son : Au début, les plans seront larges, colorés et lumineux pour imiter une vraie émission télévisée. Ensuite, les cadrages deviendront plus serrés pour montrer les réactions de Kermit et son isolement. L'éclairage deviendra progressivement plus sombre et le montage plus lent. Le son utilisera des applaudissements enregistrés, des silences et de la musique déformée. Certains sons continueront même lorsque les éléments qu'ils représentent ne sont plus présents.
 
 ### En quoi le concept répond aux attentes du public
 
-...
+Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les adultes pourront reconnaître quelque chose de leur enfance, tandis que les jeunes adultes pourront découvrir une réinterprétation sombre et originale. Le mystère autour de la réalité de Kermit et la finale permettent de surprendre la personne qui regarde et de lui faire remettre en question les événements qu'il vient de regarder.
 
 ## 3. La direction artistique (moodboard)
 
