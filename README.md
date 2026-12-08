@@ -51,7 +51,7 @@ Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les ad
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+vintage-tv
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
