@@ -51,7 +51,7 @@ Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les ad
 
 ## 3. La direction artistique (moodboard)
 
-![vintage tv](most-popular-vintage-tv-shows-and-movies1.jpg.webp)
+![vintage tv](most-popular-vintage-tv-shows-and-movies1.jpg.webp) ![psychological horror]
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
@@ -126,6 +126,6 @@ Insérez l'image ici
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Most popular vintage tv shows and movies », par ..., [Source](https://variety.com/gallery/retro-rankings-most-popular-vintage-tv-shows-and-movies/)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : ...# SYNTHESE-AUDIOVISUEL
