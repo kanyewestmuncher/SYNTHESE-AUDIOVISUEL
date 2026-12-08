@@ -65,64 +65,64 @@ Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les ad
 
 Insérez l'image ici
 
-- Scène 1 : ... (cadrage, éclairage, son)
-- Scène 2 : ...
-- Scène 3 : ...
+- Scène 1 : Le début du spectacle: Plan large sur Kermit au centre de la scène. L'éclairage est coloré et chaleureux. Une musique joyeuse et des applaudissements donnent l'impression que c'est un vrai épisode de l'émission.
+- Scène 2 : La découverte: Gros plan sur Kermit qui cherche ses amis backstage. L'éclairage devient froid et faible. La musique disparaît progressivement pour laisser place au silence et à des sons inquiétants. Kermit entend encore des applaudissements, mais ne trouve personne.
+- Scène 3 : La fin: Plan large qui révèle progressivement le théâtre complètement vide. Un seul projecteur éclaire Kermit. Les applaudissements enregistrés continuent malgré l'absence de public. Kermit poursuit son émission comme si tout était normal.
 
 ## 5. Le plan de développement
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Écrire le scénario et les dialogues.
+- Tâche : Préparer les décors et les accessoires inspirés des années 1970.
+- Tâche : Créer le storyboard et la planche d'ambiance.
+- Intervenants : Directeur, scénariste et directeur artistique.
+- Livrable de fin de phase : Scénario final, storyboard et décors préparés.
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Filmer les scènes du spectacle et du backstage.
+- Tâche : Enregistrer les dialogues et les voix des personnages.
+- Tâche : Réaliser les scènes avec les marionnettes et les effets visuels.
+- Intervenants : Directeur, caméraman, acteurs et manipulateurs de marionnettes.
+- Livrable de fin de phase : Toutes les scènes filmées et les dialogues enregistrés.
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Faire le montage vidéo et organiser les scènes.
+- Tâche : Ajouter les effets sonores, les applaudissements et la musique.
+- Tâche : Modifier les couleurs et l'éclairage pour créer la transition vers l'horreur.
+- Intervenants : Monteur vidéo, compositeur et concepteur sonore.
+- Livrable de fin de phase : Court métrage final monté et exporté.
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Publier le court métrage sur une plateforme vidéo. (YouTube)
+- Tâche : Créer une bande-annonce pour faire connaître le projet.
+- Tâche : Recueillir les commentaires et les réactions du public.
+- Intervenants : Directeur et responsable de la promotion.
+- Livrable (ou mesure de succès) : Nombre de visionnements, commentaires et réactions du public.
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : La transition entre la comédie et l'horreur pourrait sembler trop brusque. (Solution: faire évoluer progressivement l'éclairage, la musique et le montage.)
+- Risque 2 : Le twist pourrait être difficile à comprendre. (Solution: ajouter des indices subtils tout au long du film sans révéler immédiatement la vérité.)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | 10$ | nom dans les remerciements du générique.
+| 2 | 25$ | affiche numérique exclusive.
+| 3 | 50$ | accès anticipé au film et vidéo du backstage. 
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Publier une bande-annonce mystérieuse sur Instagram et TikTok en utilisant l'esthétique des anciennes émissions télévisées. Cette stratégie permet de rejoindre les jeunes amateurs d'horreur grâce au mystère, tout en attirant les adultes grâce à la nostalgie des Muppets.
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : Transformer une émission familiale et humoristique comme The Muppet Show en un court métrage d'horreur psychologique avec un twist final inattendu.
+- Ce qui le distingue de la concurrence : Contrairement aux films d'horreur qui utilisent principalement des monstres ou des scènes choquantes, ce projet mise sur la solitude, le mystère et la perception de la réalité.
+- Pourquoi il pourrait attirer des contributeurs : Le concept est original, possède une identité visuelle reconnaissable et peut intéresser autant les amateurs d'horreur que les personnes qui écoutaient les Muppets.
 
 ## 8. Sources et crédits
 
