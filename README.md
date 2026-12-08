@@ -51,7 +51,7 @@ Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les ad
 
 ## 3. La direction artistique (moodboard)
 
-vintage-tv
+most-popular-vintage-tv-shows-and-movies1.jpg.webp
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
     - Quel est le lien avec le projet? ...
