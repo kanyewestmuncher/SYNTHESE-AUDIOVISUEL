@@ -53,11 +53,11 @@ Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les ad
 
 ![vintage tv](most-popular-vintage-tv-shows-and-movies1.jpg.webp) ![psychological horror](MV5BMTUxMjEzNzE1NF5BMl5BanBnXkFtZTgwNDYwNjUzMTI@._V1_QL75_UX300_.jpg)
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Palette: Télé vintage qui rencontre l'horreur psychologique 
+    - Quel est le lien avec le projet? Les couleurs chaudes comme le rouge, le jaune et le vert représentent l'émission joyeuse du début. Les couleurs froides, sombres et désaturées représentent progressivement la réalité de Kermit.
+- Typographies (au moins 2 graisses, pour le titre et le générique) : Cooper Black Bold pour le titre, pour rappeler le style rétro des années 1970. Helvetica Light pour le générique et les textes secondaires, pour créer un contraste plus froid et moderne.
+    - Quel est le lien avec le projet? Le contraste entre les deux typographies représente le passage d'un univers nostalgique et content à une ambiance inquiétante.
+- Ambiance sonore et musique : Une musique joyeuse inspirée des vielles émissions télévisées au début et devient progressivement déformée et inquiétante. Les applaudissements enregistrés continuent même lorsque le théâtre est complètement vide. Les silences vont aussi être utilisés pour créer de la tension.
 
 ## 4. Le scénarimage
 
