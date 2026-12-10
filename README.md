@@ -63,7 +63,7 @@ Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les ad
 
 <!-- Les scènes clés -->
 
-![scéranimage](
+![scéranimage](horizontal-triptych-storyboard-combining.jpg)
 
 - Scène 1 : Le début du spectacle: Plan large sur Kermit au centre de la scène. L'éclairage est coloré et chaleureux. Une musique joyeuse et des applaudissements donnent l'impression que c'est un vrai épisode de l'émission.
 - Scène 2 : La découverte: Gros plan sur Kermit qui cherche ses amis backstage. L'éclairage devient froid et faible. La musique disparaît progressivement pour laisser place au silence et à des sons inquiétants. Kermit entend encore des applaudissements, mais ne trouve personne.
