@@ -63,7 +63,7 @@ Le projet mélange la nostalgie des Muppets avec l'horreur psychologique. Les ad
 
 <!-- Les scènes clés -->
 
-Insérez l'image ici
+![scéranimage](
 
 - Scène 1 : Le début du spectacle: Plan large sur Kermit au centre de la scène. L'éclairage est coloré et chaleureux. Une musique joyeuse et des applaudissements donnent l'impression que c'est un vrai épisode de l'émission.
 - Scène 2 : La découverte: Gros plan sur Kermit qui cherche ses amis backstage. L'éclairage devient froid et faible. La musique disparaît progressivement pour laisser place au silence et à des sons inquiétants. Kermit entend encore des applaudissements, mais ne trouve personne.
@@ -128,4 +128,10 @@ Insérez l'image ici
 
 - « Most popular vintage tv shows and movies », par Variety [Source](https://variety.com/gallery/retro-rankings-most-popular-vintage-tv-shows-and-movies/)
 - " Psychological Horror", par IMDB [Source](https://www.imdb.com/interest/psychological-horror/)
-- Contenu généré par IA : outil et version, requête utilisée : ...# SYNTHESE-AUDIOVISUEL
+- Contenu généré par IA (scénarimage): Grok 4.5, requête utilisée :
+-
+- ## 4. Le scénarimage
+
+Scène 1 : Le début du spectacle: Plan large sur Kermit au centre de la scène. L'éclairage est coloré et chaleureux. Une musique joyeuse et des applaudissements donnent l'impression que c'est un vrai épisode de l'émission.Scène 2 : La découverte: Gros plan sur Kermit qui cherche ses amis backstage. L'éclairage devient froid et faible. La musique disparaît progressivement pour laisser place au silence et à des sons inquiétants. Kermit entend encore des applaudissements, mais ne trouve personne.Scène 3 : La fin: Plan large qui révèle progressivement le théâtre complètement vide. Un seul projecteur éclaire Kermit. Les applaudissements enregistrés continuent malgré l'absence de public. Kermit poursuit son émission comme si tout était normal. 
+
+jai besoin que tu génère une image pour chaque
